@@ -1,0 +1,150 @@
+/* Page background + centering */
+.app {
+  min-height: 100vh;
+  background: #f3f4f6; /* light grey page */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+/* Outer card */
+.widget-card {
+  width: 100%;
+  max-width: 720px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(15, 23, 42, 0.12);
+  padding: 24px 32px 32px;
+  box-sizing: border-box;
+}
+
+.widget-title {
+  margin: 0 0 16px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.tasks-container {
+  margin-top: 8px;
+}
+
+/* Progress widget layout */
+.progress-widget {
+  width: 100%;
+}
+
+/* Big progress bar like Figma */
+.progress-summary {
+  margin-bottom: 20px;
+}
+
+.progress-bar {
+  position: relative;
+  width: 100%;
+  height: 18px;
+  border-radius: 999px;
+  background: #e5f6f2; /* light mint background */
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  position: relative;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #22c55e, #10b981);
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 16px;
+  box-sizing: border-box;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  transition: width 0.2s ease-out;
+}
+
+.progress-bar-label {
+  position: relative;
+}
+
+/* Inner groups card */
+.groups-card {
+  margin-top: 24px;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  overflow: hidden;
+}
+
+/* Each group row */
+.group-accordion {
+  border-bottom: 1px solid #e5e7eb;
+  background: #ffffff;
+}
+
+.group-accordion:last-child {
+  border-bottom: none;
+}
+
+.group-accordion.complete {
+  border-left: 4px solid #22c55e;
+}
+
+/* Group header row */
+.group-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 14px 18px;
+  border: none;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+
+.group-header h2 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #111827;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Optional: simple icon placeholder */
+.group-header h2::before {
+  content: "📋";
+  font-size: 14px;
+}
+
+/* "Show / Hide" text + arrow */
+.group-toggle-label {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* Tasks area */
+.group-tasks {
+  padding: 6px 18px 14px 54px; /* indent under icon/title */
+}
+
+.task-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0;
+  font-size: 13px;
+  color: #374151;
+}
+
+.task-row input[type="checkbox"] {
+  width: 14px;
+  height: 14px;
+}
